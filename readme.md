@@ -98,11 +98,11 @@ npm run preview    # static server to verify prod build
 
 ## ✅ Submission Checklist
 
-* [ ] App runs locally with `npm run dev`
-* [ ] All required tasks complete
-* [ ] Code pushed to a **forked GitHub repo** & **make a pull request to public GitHub repo** named `create-react-app-with-vite`
-* [ ] `README.md` (this file) lives at project root
-* [ ] Repo has at least **one commit per task** with descriptive messages
+* [✅] App runs locally with `npm run dev`
+* [✅] All required tasks complete
+* [✅] Code pushed to a **forked GitHub repo** & **make a pull request to public GitHub repo** named `create-react-app-with-vite`
+* [✅] `README.md` (this file) lives at project root
+* [✅] Repo has at least **one commit per task** with descriptive messages
 * [ ] Optional: Production build deployed on Netlify / Vercel (paste URL in GitHub repo description)
 
 When you’re done, paste the GitHub URL into the LMS assignment portal.
